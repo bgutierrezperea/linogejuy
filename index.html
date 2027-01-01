@@ -3,18 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>linogejuy — Desarrollo de Software</title>
+  <title>linogejuy — Software a medida</title>
+  <meta name="description" content="Herramientas web de linogejuy para escuelas, docentes, consorcios y finanzas personales: Aula Martín Pescador, ADMINCON, Libreta Docente, Cuentas y Al día.">
+  <meta name="theme-color" content="#f6f7fb">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header>
     <div class="container">
       <nav>
-        <a href="/" class="logo">linogejuy</a>
-        <div>
-          <a href="/">Inicio</a>
-          <a href="privacy.html">Política de Privacidad</a>
-          <a href="terms.html">Condiciones del Servicio</a>
+        <a href="/" class="logo"><span class="logo-mark">l</span>linogejuy</a>
+        <div class="nav-links">
+          <a href="#apps">Apps</a>
+          <a href="privacy.html">Privacidad</a>
+          <a href="terms.html">Condiciones</a>
         </div>
       </nav>
     </div>
@@ -22,44 +25,102 @@
 
   <main class="container">
     <section class="hero">
-      <h1>Desarrollo de Software a Medida</h1>
-      <p>Soluciones tecnológicas para educación, administración de consorcios, docentes y finanzas personales.</p>
-      <p style="margin-top: 1.5rem; max-width: 700px; margin-left: auto; margin-right: auto; font-size: 1rem; color: var(--text); background: #f1f5f9; padding: 1.25rem; border-radius: 8px;">
-        Linogejuy Software es una plataforma de herramientas web para la gestión educativa y docente. Su objetivo es facilitar la administración escolar. Esta aplicación no utiliza inteligencia artificial para generar imágenes ni permite la creación, distribución o uso de imágenes íntimas no consensuadas (NCII).
-      </p>
+      <a class="eyebrow" href="#aldia"><span class="dot"></span>Nuevo: Al día, préstamos entre amigos</a>
+      <h1>Software a medida para <span class="grad">escuelas, docentes, consorcios</span> y finanzas personales.</h1>
+      <p class="lead">Herramientas web simples, hechas en Jujuy para resolver problemas concretos del día a día. Se entra con tu cuenta de Google y funcionan desde el navegador, en el celular o en la computadora.</p>
     </section>
 
+    <div class="section-head" id="apps">
+      <h2>Aplicaciones</h2>
+      <p>Cinco herramientas, cada una en su dirección.</p>
+    </div>
+
     <section class="apps-grid">
-      <a href="https://aula.martinpescador.edu.ar" class="app-card" target="_blank" rel="noopener">
-        <h3>Aula Martín Pescador</h3>
-        <p>Sistema a medida para el Colegio Martín Pescador. Gestión de notas, asistencia, classroom y más. Exclusivo para el personal de nivel medio.</p>
-        <span class="link">aula.martinpescador.edu.ar →</span>
+      <a href="https://aula.martinpescador.edu.ar" class="app-card aula" target="_blank" rel="noopener">
+        <div class="app-top">
+          <div class="app-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg>
+          </div>
+          <div>
+            <span class="tag">Educación</span>
+            <h3>Aula Martín Pescador</h3>
+          </div>
+        </div>
+        <p>Sistema a medida para el Colegio Martín Pescador. Gestión de notas, asistencia, Classroom y más. Exclusivo para el personal de nivel medio.</p>
+        <div class="link"><span>aula.martinpescador.edu.ar</span><span>→</span></div>
       </a>
 
-      <a href="https://admincon.com.ar" class="app-card" target="_blank" rel="noopener">
-        <h3>AdminCom</h3>
+      <a href="https://admincon.com.ar" class="app-card admincon" target="_blank" rel="noopener">
+        <div class="app-top">
+          <div class="app-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01M12 6h.01M16 6h.01M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01"/></svg>
+          </div>
+          <div>
+            <span class="tag">Consorcios</span>
+            <h3>ADMINCON</h3>
+          </div>
+        </div>
         <p>Servicio para consorcios de edificios. Liquidación de expensas, emisión de recibos y administración integral.</p>
-        <span class="link">admincon.com.ar →</span>
+        <div class="link"><span>admincon.com.ar</span><span>→</span></div>
       </a>
 
-      <a href="https://libretadocente.com.ar" class="app-card" target="_blank" rel="noopener">
-        <h3>Libreta Docente</h3>
+      <a href="https://libretadocente.com.ar" class="app-card libreta" target="_blank" rel="noopener">
+        <div class="app-top">
+          <div class="app-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/><path d="m9 10 2 2 4-4"/></svg>
+          </div>
+          <div>
+            <span class="tag">Docentes</span>
+            <h3>Libreta Docente</h3>
+          </div>
+        </div>
         <p>Herramienta para cualquier docente de cualquier nivel. Asistencia, notas de períodos, cierres, promedios y puntaje.</p>
-        <span class="link">libretadocente.com.ar →</span>
+        <div class="link"><span>libretadocente.com.ar</span><span>→</span></div>
       </a>
 
-      <a href="https://cuentas.linogejuy.com.ar" class="app-card" target="_blank" rel="noopener">
-        <h3>Cuentas</h3>
+      <a href="https://cuentas.linogejuy.com.ar" class="app-card cuentas" target="_blank" rel="noopener">
+        <div class="app-top">
+          <div class="app-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/><path d="M6 15h4"/></svg>
+          </div>
+          <div>
+            <span class="tag">Finanzas personales</span>
+            <h3>Cuentas</h3>
+          </div>
+        </div>
         <p>Sistema personal de control de gastos. Tarjetas de crédito, gastos fijos, seguimiento y organización financiera.</p>
-        <span class="link">cuentas.linogejuy.com.ar →</span>
+        <div class="link"><span>cuentas.linogejuy.com.ar</span><span>→</span></div>
       </a>
+
+      <a href="https://presta.linogejuy.com.ar" class="app-card aldia" id="aldia" target="_blank" rel="noopener">
+        <span class="badge-new">Nuevo</span>
+        <div class="app-top">
+          <div class="app-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15v2M12 11v6M17 7v10"/></svg>
+          </div>
+          <div>
+            <span class="tag">Préstamos entre amigos</span>
+            <h3>Al día</h3>
+          </div>
+        </div>
+        <p>Sigue la deuda de un préstamo entre dos personas con el rendimiento real de Mercado Fondo, como si la plata hubiera seguido en Mercado Pago. Cada préstamo va aparte y entran los dos, cada uno con su Google.</p>
+        <div class="link"><span>presta.linogejuy.com.ar</span><span>→</span></div>
+      </a>
+    </section>
+
+    <section class="note">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/></svg>
+      <p><strong>Linogejuy Software</strong> es una plataforma de herramientas web para la gestión educativa, docente y personal. Su objetivo es facilitar la administración escolar y del día a día. Estas aplicaciones no utilizan inteligencia artificial para generar imágenes ni permiten la creación, distribución o uso de imágenes íntimas no consensuadas (NCII).</p>
     </section>
   </main>
 
   <footer>
-    <div class="container">
-      <p>&copy; 2026 linogejuy — Desarrollo de Software</p>
-      <p><a href="privacy.html">Política de Privacidad</a> · <a href="terms.html">Condiciones del Servicio</a></p>
+    <div class="container footer-inner">
+      <p>&copy; 2027 linogejuy</p>
+      <div class="footer-links">
+        <a href="privacy.html">Política de Privacidad</a>
+        <a href="terms.html">Condiciones del Servicio</a>
+      </div>
     </div>
   </footer>
 </body>

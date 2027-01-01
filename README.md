@@ -8,10 +8,11 @@ Sitio estático de Bruno (linogejuy.com.ar): proyectos personales y de venta.
 - `privacy.html` — política de privacidad
 - `terms.html` — términos
 - `styles.css` — estilos
+- `favicon.svg` — ícono
 
 Sin build: HTML/CSS puro.
 
-## Cloudflare Pages
+## Publicación (Cloudflare Workers Builds)
 
 - **Framework preset:** None / Static HTML
 - **Build command:** *(vacío)*
