@@ -1,0 +1,8 @@
+// Sitio estático en Cloudflare Workers (producción y versiones de prueba).
+{
+  "name": "linogejuy",
+  "compatibility_date": "2026-11-21",
+  "assets": {
+    "directory": "./"
+  }
+}
